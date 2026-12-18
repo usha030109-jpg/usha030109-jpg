@@ -1,16 +1,39 @@
-## Hi there 👋
 
-<!--
-**usha030109-jpg/usha030109-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Usha V 👋
 
-Here are some ideas to get you started:
+### B.Tech Artificial Intelligence and Machine Learning Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Aspiring AI/ML Engineer
+
+## 👩‍💻 About Me
+- 🎓 B.Tech AIML Student
+- 💻 Learning Python Programming
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 📊 Exploring Data Science
+- 🌱 Improving my coding and problem-solving skills
+- 🎯 Looking for internship opportunities
+
+## 🛠️ Skills
+- Python
+- HTML
+- CSS
+- NumPy (Learning)
+- Pandas (Learning)
+
+## 📚 Currently Learning
+- Python Programming
+- Data Structures and Algorithms
+- Machine Learning
+- Data Analytics
+
+## 🚀 My Goals
+- Build real-world AI/ML projects
+- Improve programming skills
+- Contribute to GitHub
+- Become an AI/ML Engineer
+
+## 📂 My Projects
+Coming Soon!
+
+---
+⭐ Thank you for visiting my profile!
